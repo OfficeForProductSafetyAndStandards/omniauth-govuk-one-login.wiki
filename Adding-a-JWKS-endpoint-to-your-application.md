@@ -29,6 +29,6 @@ get "/.well-known/jwks.json", to: "omniauth#jwks"
 
 Remember to replace `omniauth` with the name of your controller, if different.
 
-If you need to rotate your keys, you can create a new JWK (`JWT::JWK.new`) with your new key and add it to the JWKS set `JWT::JWK::Set.new`. This will return both keys.
+If you need to rotate your keys, you can create a new JWK (`JWT::JWK.new`) with your new key and add it to the JWKS set (`JWT::JWK::Set.new`). This will return both keys.
 
 Be aware that GOV.UK One Login caches JWKS endpoint responses for up to 24 hours. Therefore, during key rotation, you must continue to encode requests using the old key for **at least** 24 hours after your JWKS endpoint has started responding with both keys. After this time, you may start encoding requests with your new key, and remove the old one.
