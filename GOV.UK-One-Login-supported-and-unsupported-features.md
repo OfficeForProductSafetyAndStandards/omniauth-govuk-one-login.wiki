@@ -5,6 +5,7 @@ The following GOV.UK One Login features are supported:
 * Private key JWT client authentication method
 * ES256 signing algorithm for ID tokens
 * Full ID token validation
+* PKCE (as of v1.1.0)
 
 The following GOV.UK One Login features are **not yet** supported:
 
@@ -12,7 +13,6 @@ The following GOV.UK One Login features are **not yet** supported:
 * Identity claims
 * Back-channel logout notification and associated logout token validation
 * Max age
-* PKCE
 
 There are no plans to support:
 
