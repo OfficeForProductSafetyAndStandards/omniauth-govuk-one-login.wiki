@@ -6,12 +6,12 @@ The following GOV.UK One Login features are supported:
 * ES256 signing algorithm for ID tokens
 * Full ID token validation
 * PKCE (as of v1.1.0)
+* Back-channel logout token validation (as of v1.2.0)
 
 The following GOV.UK One Login features are **not yet** supported:
 
 * Separate authorisation requests when requesting both authentication and identity verification
 * Identity claims
-* Back-channel logout notification and associated logout token validation
 * Max age
 
 There are no plans to support:
